@@ -1,0 +1,37 @@
+# based on K&R style with adjustments for modern C++ features and personal preferences
+BasedOnStyle: K&R
+
+# language and standard
+Language: Cpp
+Standard: Latest
+
+# Indentation settings
+IndentWidth: 4
+TabWidth: 4
+UseTab: Never
+
+# K&R style typically does not break before braces, but we want to customize it for modern C++
+BreakBeforeBraces: Custom
+BraceWrapping:
+  AfterCaseLabel: false
+  AfterClass: false
+  AfterControlStatement: Never    # brace following if/for/while will be on the same line 
+  AfterEnum: false
+  AfterFunction: false             # brace following function definition will be on the same line
+  AfterNamespace: false
+  AfterObjCDeclaration: false
+  AfterStruct: false
+  BeforeCatch: false
+  BeforeElse: false               # } else { will be on the same line
+  BeforeLambdaBody: false
+  BeforeWhile: false
+
+# Indentation for access modifiers in classes (public, private, protected)
+AccessModifierOffset: -4
+
+# Don't allow short blocks or if statements to be on a single line, to improve readability
+AllowShortBlocksOnASingleLine: Never
+AllowShortIfStatementsOnASingleLine: Never
+
+# Align pointer and reference operators to the left (e.g., int* ptr; instead of int *ptr;)
+PointerAlignment: Left

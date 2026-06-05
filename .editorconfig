@@ -1,0 +1,10 @@
+root = true
+# match all c++ source files
+[*.{cpp,h,hpp,cc,cxx}]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+# use 4 spaces for indentation
+indent_style = space
+indent_size = 4
